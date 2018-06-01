@@ -1,7 +1,7 @@
 Welcome to the **seleniumjava** wiki!
 
 ##### Table of Contents  
-[Initial start](#headers)  
+[Initial start](https://github.com/andisan86/seleniumjava/wiki/Initial-Start)  
 [API test using RestAssured](#emphasis)  
 ...snip...    
 <a name="headers"/>
